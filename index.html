@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Typing</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="java.js" defer></script>
+</head>
+
+<body>
+    <div class="cantainer">
+        <div class="timeSection">
+            <label><b>Select Time: </b>
+                <select id="timeSelect">
+                    <option value="60">60 sec</option>
+                    <option value="90">90 sec</option>
+                    <option value="120">120 sec</option>
+                </select>
+            </label>
+            <h2><b>Time: </b> <span style="color: red;" id="countdown">60 </span>sec</h2>
+
+        </div>
+        <p id="first" class="allpara">Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda sed ex
+            quibusdam est maiores
+            officia
+            nesciunt perferendis nostrum sint corporis distinctio praesentium blanditiis, esse, dolores earum eius
+            itaque saepe? Eaque.</p>
+
+        <p id="second" style="display: none;" class="allpara">Typing speed is an important skill in today’s digital
+            world. It helps
+            you work faster,
+            improve accuracy, and
+            save time while writing code, emails, or documents. Regular typing practice improves muscle memory and
+            focus. Try to type this paragraph without looking at the keyboard and avoid making mistakes. Speed is
+            important, but accuracy matters even more than speed.</p>
+
+        <p id="third" style="display: none;" class="allpara">Learning to type faster is not just about moving your
+            fingers quickly.
+            It is about
+            training your brain to
+            recognize words and patterns automatically. When you practice typing daily, your accuracy improves and
+            mistakes become fewer. A good typing habit also reduces stress and helps you focus better on your work.
+            Remember, slow and accurate typing is always better than fast and careless typing.</p>
+
+        <p id="four" style="display: none;" class="allpara">A good posture makes typing more comfortable.
+            Keep your back straight and shoulders relaxed.
+            Place your fingers on the correct keys.
+            This reduces mistakes and improves efficiency.</p>
+
+        <p id="five" style="display: none;" class="allpara">Consistency is more important than long practice sessions.
+            Typing for ten minutes daily is enough.
+            Avoid looking at the keyboard while typing.
+            Trust your fingers and stay focused.</p>
+
+        <textarea name="Typing" id="textArea" spellcheck="false"></textarea>
+
+        <div class="start_stop">
+            <button class="stop">Pause</button>
+        </div>
+
+        <div class="popup">
+            <span class="dltBtn">❌</span>
+            <div class="popup_item">
+                <div class="wpm">
+                    <p><b>WPM</b></p>
+                    <span class="result" id="wpm">72 </span>
+                </div>
+
+                <div class="acc">
+                    <p><b>ACC</b></p>
+                    <span class="result" id="acc">72</span>
+                </div>
+
+            </div>
+            <div class="totalword"><b>TOTAL WORDS: <span style="color: #d61f1f ;" id="total">0</span></b></div>
+        </div>
+
+    </div>
+
+    </div>
+</body>
+
+</html>
